@@ -6,25 +6,31 @@ description: "The Problem Stack: known-said, known-unsaid and unknown-unsaid pro
 topic: messaging
 learnings: problem-stack
 date: 2026-08-22
+updated: 2026-11-30
 readingTime: 6
 ogImage: /assets/img/og/problem-stack.png
 ---
+
+Naming the problem everyone in your market already talks about proves only that
+you know which industry your prospect is in. The problems worth writing about sit
+two levels below it, and the deepest one is where a deal is won.
 
 Open any B2B sales page in any category and you will find the same first move:
 name the pain. *Your pipeline is unpredictable. Your reps waste hours on research.
 Your data is stale.* All true, all recognisable, and all completely inert,
 because every competitor opens exactly the same way.
 
-There is a better model for this, credited to the sales coach Taki Moore and laid
-out by Stephen Steers on *Startups For the Rest of Us*. It splits customer
-problems into three levels, and almost all marketing lives at the first one.
+There is a better model for this, laid out by Stephen Steers on *Startups For the
+Rest of Us* and credited by him to Taki Moore. It splits customer problems into
+three levels, and almost all marketing lives at the first one. The salon that runs
+through this article is our own worked example, not his.
 
 ## Level 1: the known, said problem
 
 What the customer will discuss openly with anyone. Everybody in the industry knows
 it. It is in the trade press and on every vendor's homepage.
 
-*"A salon owner has trouble retaining clients."*
+Take a salon: the owner has trouble retaining clients.
 
 Saying this back to a prospect proves **nothing**. You have demonstrated that you
 know what industry they are in. Worse, because every competitor opens here, level-1
@@ -37,8 +43,7 @@ Get it right and you have earned exactly the right to keep talking.
 ## Level 2: the known, unsaid problem
 
 What they know perfectly well but would only tell someone they trust, because
-they are slightly embarrassed by it, or unsure whether it is normal, or because
-saying it out loud has political cost.
+they are slightly ashamed of it, or unsure whether it is normal.
 
 The salon owner knows retention is bad. What they do not say out loud is that they
 have no idea *which* stylists are losing the clients, and they suspect it is the one
@@ -50,8 +55,9 @@ properly. It is also the moment the comparison grid stops mattering, because no
 competitor's homepage said it.
 
 Level-2 problems are findable, but not from firmographic data. They come from
-talking to customers, and above all from listening for the thing said *after*
-the official answer. The official answer is level 1. The sentence that starts
+talking to customers, which is why [the first call is a research
+interview](/resources/the-first-call-is-research/), and above all from listening
+for the thing said *after* the official answer. The official answer is level 1. The sentence that starts
 "honestly, the real issue is…" is level 2.
 
 ## Level 3: the unknown, unsaid problem
@@ -105,10 +111,11 @@ A level-1 opener (*"most teams struggle to keep their prospect data fresh"*) is
 correctly classified as a template within about four words, because it is true of
 everybody and therefore addressed to nobody.
 
-A level-2 opener is addressed to a person. A level-3 opener is the rarest thing in
-an inbox: **information**. It is worth reading even if the reader never buys, and
-that is the actual bar for cold outreach: not "is this persuasive" but
-"is this worth the ninety seconds regardless of the outcome."
+A level-2 opener is addressed to a person, which is [what personalisation
+means](/resources/cold-email-personalisation/). A level-3 opener is the
+rarest thing in an inbox: **information**. It is worth reading even if the reader
+never buys, and that is the actual bar for cold outreach: is this worth the ninety
+seconds whether or not anything comes of it.
 
 ## The practical version
 
@@ -119,5 +126,5 @@ For each segment you sell to, write three sentences and keep them on one page:
 3. The consequence they have not connected yet. *(Earn the meeting with this.)*
 
 If you cannot fill in row three, you do not yet know the segment well enough to
-differentiate in it, and no amount of subject-line testing will substitute. That
-is a research gap, not a copywriting gap, and the fix is conversations.
+differentiate in it, and no amount of subject-line testing will substitute. The
+gap is in research, and the fix is conversations.
