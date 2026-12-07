@@ -6,12 +6,18 @@ description: "Why qualified prospects go quiet, how to tell a slow deal from a n
 topic: targeting
 learnings: activated-not-could-want, the-free-test, already-staffed, lost-to-whom, nobody-takes-a-meeting, in-house-objection
 date: 2026-08-23
+updated: 2026-12-07
 readingTime: 7
 ogImage: /assets/img/og/who-to-approach.png
 ---
 
-Here is a pattern every founder-led sales motion produces eventually. You build a
-good list. The fit is genuinely there. You get meetings, a decent rate of them.
+The prospects worth emailing this quarter are the ones where somebody's current
+quarter depends on solving the problem you solve. Fit tells you which companies
+could want it; only that tells you who will buy now, and the difference is
+visible from outside.
+
+Here is the pattern that rule explains, and every founder-led sales motion
+produces it eventually. You build a good list. The fit is genuinely there. You get meetings, a decent rate of them.
 People are warm on the call, they say the problem is real, some of them even try
 the product. And then nothing happens, over and over, and the pipeline reads as
 a series of deals that are *almost* moving.
@@ -21,10 +27,10 @@ Jason Cohen describing the actual mechanism, in a teardown of a company with
 exactly this shape of pipeline:
 
 > There's usually just a couple of things at a time that a person at an enterprise
-> has, where if they drop that, that's their job. Now, when you're one of those,
-> you get the attention. If it's not one of those top one, two, maybe three things
-> that's on their plate right now, they take the sales meeting, they take the demo,
-> they might even try it, and then they don't buy.
+> has … where like if they drop that, that's their job. Now, when you're one of
+> those, you get the attention … If it's not one of those top one, two, maybe three
+> things that's on their plate right now [then] they take the sales meeting, they
+> take the demo, they might even try it, and then they don't buy.
 >
 > Jason Cohen
 
@@ -60,10 +66,9 @@ almost nobody scores for it.
 You cannot see someone's OKRs. You can see the artefacts of them, and they are
 surprisingly legible:
 
-- **A recent hire into the owning role.** Somebody hired a Head of Partnerships
-  eleven weeks ago. That person has a first-quarter plan and needs it to work.
-  This is the single strongest activation signal available publicly, and it has a
-  short half-life.
+- **A recent hire into the owning role.** Say somebody hired a head of
+  partnerships eleven weeks ago. That person has a first-quarter plan and needs it
+  to work, and the signal has a short half-life.
 - **An announced push into a new market or segment.** A launch page, a press note,
   a careers page suddenly listing three roles in one region. Someone owns that
   announcement.
@@ -83,11 +88,11 @@ describes anybody's week.
 When a deal dies, there is one forensic question worth asking, and most teams
 never ask it. Cohen again:
 
-> They didn't buy from you. Now my question is, did they buy from someone else? If
-> the answer is yes, then the problem is, no, they *did* buy, but not from you. On
-> the other hand, if they just had a no-buy, then it's not a question of how you're
-> different from the competition. It's that you didn't find people where this is in
-> their priority list.
+> They didn't buy from you. Now my question is, did they buy from someone else?
+> … If the answer is yes, then the problem is, no, they did buy, but not from you.
+> On the other hand, if they just had a no-buy, then it's not a question of how
+> you're different from the competition. It's that you didn't find people where
+> this is in their priority list.
 >
 > Jason Cohen
 
@@ -102,6 +107,8 @@ If you are mostly losing to competitors, congratulations: you have found the
 market and you have [a differentiation problem, which is tractable](/resources/problem-stack/). If you are
 mostly getting no-decisions, **the pitch is fine and the list is wrong**, and every
 hour spent rewriting email copy is an hour spent on the wrong end of the problem.
+The place to learn which one you have is [the first call, run as a research
+interview](/resources/the-first-call-is-research/).
 
 Most CRMs record "Closed Lost" for both.
 
@@ -120,8 +127,8 @@ move from *replace* to *let your people do the part only people can do*, and you
 need a sponsor above the affected team.
 
 **Nobody takes a meeting to be sold to.** Cohen, describing his own inbox: *"I get
-cold emails every day for crap. I don't take the meeting. I only take sales calls
-if I'm in the market to buy it."* Your reply-rate ceiling is set by what share of
+emails every day, cold emails every day for crap. I don't take the meeting. I only
+take sales calls if I'm in the market to buy it."* Your reply-rate ceiling is set by what share of
 your list is in-market, and your subject line does not move it. If reply rates are
 bad, the list is the first suspect, and [reading its rows against each company's
 own site](/resources/clean-a-prospect-list/) is the first check.
@@ -142,4 +149,4 @@ own site](/resources/clean-a-prospect-list/) is the first check.
 
 The uncomfortable implication is that a well-written email to an unactivated buyer
 performs about as well as a badly written one, and both look like a copywriting
-problem. They are a targeting problem wearing a copywriting costume.
+problem when the problem is the list.
