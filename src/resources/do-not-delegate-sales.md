@@ -6,9 +6,16 @@ description: "How to run founder-led sales: the revenue thresholds that decide w
 topic: sales motion
 learnings: do-not-delegate-sales, two-reps-or-none, learning-before-scale, introvert-script, activity-model
 date: 2026-08-24
+updated: 2026-12-28
 readingTime: 7
 ogImage: /assets/img/og/do-not-delegate-sales.png
 ---
+
+Do not hire a salesperson until you have run the whole sales process yourself at
+least ten times, from first contact to signature or death, and written it down.
+Below about $300,000 in annual revenue nothing sales-related should leave the
+founder at all, and when the hire does come, it is two people or none. Everything
+below is the reasoning and the numbers behind those three sentences.
 
 The wish is universal and completely understandable: hire someone who is good at
 selling, so the founder can go back to building the thing. It is also the most
@@ -22,7 +29,8 @@ are bad at their jobs.
 
 ## The ladder
 
-One practitioner's thresholds for what may leave the founder, and when:
+Stephen Steers' thresholds, laid out on *Startups For the Rest of Us*, for what may
+leave the founder and when:
 
 | Revenue | What can be delegated |
 |---|---|
@@ -65,21 +73,21 @@ With a single rep, every disappointing quarter produces the same unresolvable
 debate: is it them, or is it us? You cannot answer it, so you either fire someone
 who was right or keep someone who was wrong, and both cost a year.
 
-One related rule: **never hire commission-only.** It reads as risk-free. The risk is
-that it signals to the candidate that you do not trust your own process enough to
-fund it, which selects for exactly the people who will not stay.
+One related rule from the same conversation: **never hire commission-only.** It
+reads as risk-free. What it signals to the candidate is that you do not trust your
+own process enough to fund it.
 
 ## Learning first, scale last
 
-Which channel to use early is not a scale question either. The order that produces
-the most learning, from most context to least:
+Which channel to use early is not a scale question either. Steli Efti's order, the
+one that produces the most learning, runs from most context to least:
 
 1. **In person.** Highest bandwidth, lowest volume. You see the face when the price
    lands.
 2. **Cold calling.** Real-time objections, still conversational.
 3. **Cold email.** Scale, and almost no signal per attempt.
 
-> In the early days I wouldn't worry about what does scale or not. I would focus
+> In the early days I wouldn't worry about what does scale or not… I would focus
 > more on how I can learn as much as humanly possible about my customer.
 >
 > Steli Efti
@@ -90,13 +98,15 @@ attempt: a non-reply carries no information at all. Fifty conversations tell you
 more than five thousand sends, and they take less calendar time than you think.
 Never having made a cold call is not a reason to start with email, either:
 [getting competent at a channel takes two days of reading and one bad first
-call](/resources/learn-a-channel-fast/), not a course.
+call](/resources/learn-a-channel-fast/), not a course. And when you do reach the
+email stage, [the four-email sequence](/resources/cold-email-sequence/) that goes
+with these rules is already written.
 
 ## The activity model, with numbers
 
-Founder-led sales sounds vague until someone counts it. One worked example: **104
-conversations produced 24 sales calls**, which produced $10,000–20,000 a month in
-recurring revenue. That is a **23% conversation-to-call rate**.
+Founder-led sales sounds vague until someone counts it. One founder's numbers, read
+out on the same podcast: **104 coffee chats produced 24 sales calls**, which produced
+$10,000–20,000 a month in recurring revenue. That is a **23% chat-to-call rate**.
 
 That is a usable model. It says roughly four conversations per booked call, and it
 sets an honest expectation for the top of the funnel: if you want two calls a week,
@@ -104,9 +114,10 @@ you need about eight conversations a week, every week. It also reframes what the
 work is. The unit is the conversation had, and 104 of them is a quarter of
 deliberate effort. It does not take a heroic year.
 
-Pair it with the win rate you should expect once the calls happen: you will lose
-75–85% of first meetings, and 25% is a very good win rate. Nothing in those numbers
-is a sign that something is broken.
+Pair it with the win rate you should expect once the calls happen. Pete Kazanjy's
+numbers: you will lose 75–85% of first meetings, a 25% win rate is very good, and
+10–15% is normal in a new category. Nothing in those numbers is a sign that
+something is broken.
 
 ## If you hate selling
 
@@ -115,7 +126,7 @@ does not believe they are any good at it.
 
 The answer is a script:
 
-> I'm the founder. I'm really not a salesperson, but I know you wanted a demo: talk
+> I'm the founder. I'm really not a salesperson, but I know you wanted a demo… talk
 > to me about your setup today.
 >
 > A founder's opening line
@@ -128,10 +139,10 @@ came for.
 
 What makes this easier is [preparation](/resources/prepare-for-a-sales-call/)
 rather than charisma: the ten objections written down with short answers, a
-handful of specific examples you can recall rather than invent, and the price said
-out loud on the first call. Those
-three remove most of what makes selling uncomfortable, and none of them requires
-being an extrovert.
+handful of specific examples you can recall rather than invent, and
+[the price said out loud on the first call](/resources/test-your-price-on-a-sales-call/).
+Those three remove most of what makes selling uncomfortable, and none of them
+requires being an extrovert.
 
 None of them requires much software either. The stack that supports all of this is
 [four jobs and a spreadsheet](/resources/founder-sales-stack/) for longer than most
